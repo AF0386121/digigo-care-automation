@@ -1,12 +1,16 @@
 {
   "valid_patient": {
     "name": "Test Patient",
-    "phone": "9876543210",
+    "phone": "8095293991",
     "age": 25,
-    "gender": "Male"
+    "gender": "Female"
   },
   "valid_login": {
     "email": "test.qjars@gmail.com",
     "password": "Test@1234"
+  },
+  "clinic": {
+    "clinic_name": "Test clinic",
+    "clinic_id": 10
   }
 }

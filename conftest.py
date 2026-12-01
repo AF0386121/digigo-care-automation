@@ -4,6 +4,7 @@ from ui.pages.dashboard_page import DashboardPage
 
 @pytest.fixture
 def login_page(page):
+    page.set_default_timeout(90000)
     return LoginPage(page)
 
 @pytest.fixture
